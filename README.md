@@ -1,29 +1,74 @@
 # Web Development Practical Lab
 
-Five independent projects for the practical record.
+A collection of five responsive web development projects built with HTML, CSS and JavaScript by **Ankit Kumar**.
 
-| Task | Folder | Open in a browser |
+## Projects
+
+| No. | Project | Features |
 | --- | --- | --- |
-| 1. My Introduction | `01-my-introduction` | `index.html` |
-| 2. Student Registration | `02-student-registration` | `registration.html` |
-| 3. My College | `03-my-college` | `index.html` |
-| 4. Simple Calculator | `04-simple-calculator` | `index.html` |
-| 5. Personal Portfolio | `portfolio` | `index.html` |
+| 01 | [My Introduction](01-my-introduction/index.html) | Personal profile, photo, education, hobbies, interests and contact links |
+| 02 | [Student Registration](02-student-registration/registration.html) | Validated form, ERP number, course selection and a student table that updates on submission |
+| 03 | [My College](03-my-college/index.html) | University logo, campus photo, courses, campus life and admissions information |
+| 04 | [Everyday Calculator](04-simple-calculator/index.html) | Phone-style keypad, arithmetic, percent, sign change and keyboard input |
+| 05 | [Personal Portfolio](portfolio/index.html) | Project gallery with screenshots and links, education, skills and contact information |
 
-## Running the projects
+## Project structure
 
-Open the workspace in VS Code. Open each HTML file in a browser to view it. Keep the accompanying CSS, JavaScript and image files in their folders.
+```text
+web_project_1sem/
+├── 01-my-introduction/
+│   ├── index.html
+│   ├── style.css
+│   └── profile.svg
+├── 02-student-registration/
+│   ├── registration.html
+│   └── script.js
+├── 03-my-college/
+│   ├── index.html
+│   ├── style.css
+│   ├── logo.png
+│   └── campus.png
+├── 04-simple-calculator/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+├── portfolio/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── profile.svg
+│   └── project-images/
+├── screenshots/
+└── README.md
+```
 
-## Personalizing
+## Run locally
 
-The introduction and portfolio use example personal details. Replace the name, education, hobbies, profile URL and contact email with your own details. Both pages currently use the image from `01-my-introduction/profile.svg`. To change it, update the image files and their HTML alternative text.
+1. Open the project folder in VS Code.
+2. Open any HTML file in a browser.
+3. Start with [portfolio/index.html](portfolio/index.html) to explore all four projects.
 
-The college name and student records are fictional examples. The registration form includes an ERP number field and uses ERP numbers in the sample table. It demonstrates browser input validation and a confirmation message. Submitting adds the student to the table on the current page. Refreshing clears added rows. The form does not send student information.
+No installation or build step is required. Keep the folders together so the project links, styles, scripts and images load correctly.
 
-## Calculator
+## Project notes
 
-Use the phone-style keypad or type into the number fields. Choose an operation and press equals. The calculator also supports clear, sign change, percent and keyboard input.
+- The registration form adds the submitted name, ERP number and course to the table. Added rows are cleared when the page refreshes. The form does not send data to a server.
+- The calculator supports addition, subtraction, multiplication and division. It also includes clear, delete, percent and sign controls.
+- Each project includes a link back to the portfolio gallery.
 
-## Submission
+## Screenshots
 
-Upload these folders and this README to your GitHub repository when ready. Keep the folder structure so the portfolio project links continue to work.
+| My Introduction | Student Registration |
+| --- | --- |
+| ![My Introduction](screenshots/web_01.png) | ![Student Registration](screenshots/web_02.png) |
+| **My College** | **Everyday Calculator** |
+| ![My College](screenshots/web_03.png) | ![Everyday Calculator](screenshots/web_04.png) |
+| **Personal Portfolio** | |
+| ![Personal Portfolio](screenshots/web_05.png) | |
+
+## Contact
+
+- Email [ankit03970@gmail.com](mailto:ankit03970@gmail.com)
+- GitHub [blacckkat](https://github.com/blacckkat)
+- LinkedIn [Ankit Kumar](https://www.linkedin.com/in/ankit-kumar-64861b429)
+
